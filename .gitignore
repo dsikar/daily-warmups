@@ -1,0 +1,9 @@
+# Binary/compiled artifacts (intentional exclusions)
+*.pdf
+*.mscz
+*.mscz~
+*.mxl
+
+# Editor/OS noise
+.DS_Store
+*~
